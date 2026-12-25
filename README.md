@@ -122,7 +122,7 @@ Audio-Bass-Treble-Control/
 
 ## Project documentation
 
-The original lab report is available in [`docs/analog-circuits-lab-report.docx`](docs/analog-circuits-lab-report.docx).
+The original lab report is available in [`docs/analog-circuits-lab-report.docx`](analog-circuits-lab-report.docx).
 
 ## Credits
 
