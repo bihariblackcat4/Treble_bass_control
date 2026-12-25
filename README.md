@@ -19,7 +19,7 @@ The input audio signal first passes through a voltage-follower buffer. The buffe
 
 ## Circuit diagram
 
-![Circuit diagram](assets/circuit-diagram.png)
+![Circuit diagram](circuit-diagram.png)
 
 The first op-amp stage is configured as an input buffer. The second stage implements the active tone-control network.
 
@@ -38,7 +38,7 @@ The first op-amp stage is configured as an input buffer. The second stage implem
 | C6 | 10 µF |
 | Supply | Dual ±12 V DC |
 
-![IC 741 pinout](assets/ic741-pinout.png)
+![IC 741 pinout](ic741-pinout.png)
 
 ## Design calculations
 
@@ -70,13 +70,13 @@ The report records measurements with a 1 Vpp input while sweeping 20 Hz–20 kHz
 
 ### Bass response
 
-![Bass frequency response](assets/bass-frequency-response.png)
+![Bass frequency response](bass-frequency-response.png)
 
 The recorded bass response shows the largest change at low frequencies, approaching the midpoint response as frequency increases.
 
 ### Treble response
 
-![Treble frequency response](assets/treble-frequency-response.png)
+![Treble frequency response](treble-frequency-response.png)
 
 The recorded treble response shows increasing boost or attenuation at higher frequencies.
 
@@ -84,13 +84,13 @@ The recorded treble response shows increasing boost or attenuation at higher fre
 
 Breadboard and oscilloscope observations from the project report:
 
-![Breadboard implementation](assets/breadboard-implementation.jpeg)
+![Breadboard implementation](breadboard-implementation.jpeg)
 
-![Oscilloscope waveform observation](assets/oscilloscope-waveforms-1.jpeg)
+![Oscilloscope waveform observation](oscilloscope-waveforms-1.jpeg)
 
-![Oscilloscope waveform observation](assets/oscilloscope-waveforms-2.jpeg)
+![Oscilloscope waveform observation](oscilloscope-waveforms-2.jpeg)
 
-![FFT observation](assets/fft-observation.png)
+![FFT observation](fft-observation.png)
 
 ## Repository structure
 
